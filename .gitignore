@@ -1,11 +1,141 @@
+# Environment variables
 .env
 .env.local
-backend/.env
-venv/
+.env.*.local
+.env.example
+
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
 *.pyc
+.pyre/
+venv/
+env/
+ENV/
+.venv
+.virtualenv
+venv.bak/
+env.bak/
+
+# Node.js / Frontend
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Next.js
 .next/
+out/
+*.tsbuildinfo
+
+# Build outputs
 dist/
 build/
+.vercel/
+
+# IDE
 .vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+supabase/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Secrets
+secrets/
+*.key
+*.pem
+.ssh/
+
+# Docker
+.dockerignore
+
+# Misc
+.classpath
+.c9/
+*.launch
+.scalablytyped
+
+# IDE specific
+nbproject/
+.idea/
+.vscode/settings.json
+.vscode/launch.json
+
+# Local development
+localhost/
+local/
+
+# Deployment
+.env.production
+.env.staging
